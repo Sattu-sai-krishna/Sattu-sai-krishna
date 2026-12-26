@@ -1,20 +1,38 @@
-# Sattu Sai Krishna
+![Sattu Sai Krishna — Python Backend and Applied AI, Chennai, India](./profile-banner.svg)
 
-**Python backend developer · Applied AI** · [LinkedIn](https://linkedin.com/in/sattu-sai-krishna-16b7b12bb)
+I build **Python APIs and AI applications**. My projects range from a college assistant that searches course material to a Windows app that runs a language model locally.
 
-I build APIs and AI tools that help people search documents, run language models locally and make predictions from structured data.
+[Connect on LinkedIn](https://linkedin.com/in/sattu-sai-krishna-16b7b12bb) · [Browse repositories](https://github.com/Sattu-sai-krishna?tab=repositories)
 
-## Selected projects
+## Featured work
 
-### [College AI Assistant](https://github.com/Sattu-sai-krishna/college-ai-assistant)
-Students can ask questions by text or voice. The FastAPI backend uses FAISS to find relevant material and LangGraph to decide when to retry a search before answering.
+| Project | What it does | Explore the code |
+| :--- | :--- | :--- |
+| **[College AI Assistant](https://github.com/Sattu-sai-krishna/college-ai-assistant)** | Answers student questions using document retrieval, with support for audio and image uploads. | [FastAPI routes](https://github.com/Sattu-sai-krishna/college-ai-assistant/blob/main/backend/main.py) |
+| **[JARVIS Desk](https://github.com/Sattu-sai-krishna/jarvis)** | Streams local Llama 3.2 responses through Ollama and handles reminders and app launches through separate commands. | [Desktop app](https://github.com/Sattu-sai-krishna/jarvis/blob/main/desktop.py) · [Tests](https://github.com/Sattu-sai-krishna/jarvis/blob/main/test_desktop.py) |
+| **[FIFA Rating Predictor](https://github.com/Sattu-sai-krishna/fifa_static_model)** | Compares linear regression, random forest and XGBoost on synthetic player data and serves predictions through an API. | [Training](https://github.com/Sattu-sai-krishna/fifa_static_model/blob/main/src/train.py) · [API](https://github.com/Sattu-sai-krishna/fifa_static_model/blob/main/app/api.py) |
 
-### [JARVIS Desk for Windows](https://github.com/Sattu-sai-krishna/jarvis)
-JARVIS streams answers from a local Llama 3.2 model through Ollama. Separate commands manage reminders and tasks, and the app asks for confirmation before launching programs.
+## Inside the College AI Assistant
 
-[Desktop implementation](https://github.com/Sattu-sai-krishna/jarvis/blob/main/desktop.py) · [Tests](https://github.com/Sattu-sai-krishna/jarvis/blob/main/test_desktop.py)
+**How does a student go from a lecture recording to an answer?**
 
-### [FIFA Player Rating Predictor](https://github.com/Sattu-sai-krishna/fifa_static_model)
-I compared linear regression, random forest and XGBoost for predicting player ratings from attributes like pace, passing and position. The project includes a generator for 5,000 synthetic player records so you can run the pipeline without downloading a dataset.
+1. **Upload** — The `POST /upload` endpoint accepts lecture audio. Faster-Whisper converts speech to text for retrieval.
+2. **Search** — The assistant uses FAISS to find passages relevant to the student's question.
+3. **Answer** — The `POST /agent/ask` route invokes a LangGraph workflow and returns the answer with the steps the agent took.
 
-[Setup and API guide](https://github.com/Sattu-sai-krishna/fifa_static_model#readme)
+[View the architecture and setup guide](https://github.com/Sattu-sai-krishna/college-ai-assistant#readme)
+
+<details>
+<summary><strong>Explore the ML pipeline and desktop tests</strong></summary>
+
+### From player attributes to an API prediction
+
+[Generate 5,000 synthetic players](https://github.com/Sattu-sai-krishna/fifa_static_model/blob/main/src/generate_data.py) → [Compare regression models](https://github.com/Sattu-sai-krishna/fifa_static_model/blob/main/src/train.py) → [Serve predictions with FastAPI](https://github.com/Sattu-sai-krishna/fifa_static_model/blob/main/app/api.py)
+
+The synthetic dataset makes the pipeline reproducible without a separate download. Performance on real player data would need a separate evaluation.
+
+### Testing a local AI assistant
+
+The [JARVIS test suite](https://github.com/Sattu-sai-krishna/jarvis/blob/main/test_desktop.py) covers response streaming, reminders, system status and command safety. The [Windows guide](https://github.com/Sattu-sai-krishna/jarvis/blob/main/DESKTOP.md) explains how to run the app locally.
+
+</details>
