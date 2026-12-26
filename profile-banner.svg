@@ -1,8 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270">
 <title>Sattu Sai Krishna — Python Backend and Applied AI</title>
+<style>
+@keyframes tide {from{transform:translateY(-7px)}to{transform:translateY(8px)}}
+@keyframes trace {to{stroke-dashoffset:-800}}
+@media (prefers-reduced-motion:no-preference){
+#ribbon path{animation:tide 3.6s ease-in-out infinite alternate}
+#ribbon path:nth-child(3n){animation-delay:-1.2s}
+#ribbon path:nth-child(3n+1){animation-delay:-2.4s}
+#pulse{animation:trace 5s linear infinite}}
+</style>
 <defs><linearGradient id="bg"><stop stop-color="#091529"/><stop offset="1" stop-color="#10344b"/></linearGradient><linearGradient id="wave"><stop stop-color="#667bff"/><stop offset="1" stop-color="#4fffe1"/></linearGradient></defs>
 <rect width="1200" height="270" rx="20" fill="url(#bg)"/>
-<g fill="none" stroke="url(#wave)" stroke-width="2"><path d="M640 200 C790 210 824 -165 964 100 S1120 254 1200 140" opacity="0.35"/>
+<g id="ribbon" fill="none" stroke="url(#wave)" stroke-width="2"><path d="M640 200 C790 210 824 -165 964 100 S1120 254 1200 140" opacity="0.35"/>
 <path d="M640 197 C790 214 824 -153 964 104 S1120 244 1200 136" opacity="0.37"/>
 <path d="M640 194 C790 218 824 -141 964 108 S1120 234 1200 132" opacity="0.40"/>
 <path d="M640 191 C790 222 824 -129 964 112 S1120 224 1200 128" opacity="0.42"/>
@@ -29,4 +38,5 @@
 <path d="M640 128 C790 306 824 123 964 196 S1120 14 1200 44" opacity="0.90"/>
 <path d="M640 125 C790 310 824 135 964 200 S1120 4 1200 40" opacity="0.92"/>
 <path d="M640 122 C790 314 824 147 964 204 S1120 -6 1200 36" opacity="0.95"/></g>
+<path id="pulse" d="M640 164 C790 258 824 -21 964 148 S1120 134 1200 92" fill="none" stroke="#bafff5" stroke-width="3" stroke-linecap="round" stroke-dasharray="46 754"/>
 <g font-family="Segoe UI, Arial, sans-serif"><text x="56" y="68" fill="#60f3d5" font-family="monospace" font-size="21" letter-spacing="4">CHENNAI / INDIA</text><text x="52" y="149" font-size="66" font-weight="700" fill="white">Sattu Sai Krishna</text><text x="56" y="210" font-size="32" fill="#c5dbfa">Python Backend  ·  Applied AI</text></g></svg>
