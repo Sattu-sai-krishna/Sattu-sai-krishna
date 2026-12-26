@@ -1,4 +1,4 @@
-![Sattu Sai Krishna — Python Backend and Applied AI, Chennai, India](./profile-banner.svg)
+![Sattu Sai Krishna — Python Backend and Applied AI, Chennai, India](./waveform.svg)
 
 I build **Python APIs and AI applications**. My projects range from a college assistant that searches course material to a Windows app that runs a language model locally.
 
