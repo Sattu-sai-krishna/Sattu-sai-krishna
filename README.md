@@ -4,6 +4,12 @@ I build **Python APIs and AI applications**. My projects range from a college as
 
 [Connect on LinkedIn](https://linkedin.com/in/sattu-sai-krishna-16b7b12bb) · [Browse repositories](https://github.com/Sattu-sai-krishna?tab=repositories)
 
+## Tech stack
+
+![Python, FastAPI, scikit-learn, Docker, Git, React, TypeScript and Tailwind CSS](https://skillicons.dev/icons?i=python,fastapi,sklearn,docker,git,react,ts,tailwind&theme=dark)
+
+**AI tools** · LangGraph · FAISS · Ollama · Faster-Whisper · XGBoost
+
 ## Featured work
 
 | Project | What it does | Explore the code |
@@ -36,3 +42,7 @@ The synthetic dataset makes the pipeline reproducible without a separate downloa
 The [JARVIS test suite](https://github.com/Sattu-sai-krishna/jarvis/blob/main/test_desktop.py) covers response streaming, reminders, system status and command safety. The [Windows guide](https://github.com/Sattu-sai-krishna/jarvis/blob/main/DESKTOP.md) explains how to run the app locally.
 
 </details>
+
+## GitHub activity
+
+<img width="49%" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sattu-sai-krishna&theme=tokyonight"> <img width="49%" alt="Languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sattu-sai-krishna&theme=tokyonight">
